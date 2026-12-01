@@ -41,7 +41,7 @@ fn main() -> ExitCode {
     match aoc() {
         Ok(()) => ExitCode::SUCCESS,
         Err(error) => {
-            println!("{} {error}", "Error:".red());
+            eprintln!("{} {error}", "Error:".red());
             ExitCode::FAILURE
         }
     }

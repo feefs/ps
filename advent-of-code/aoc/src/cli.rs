@@ -1,9 +1,9 @@
 use clap::{Parser, Subcommand};
 
 #[derive(Parser)]
-#[clap(about, version)]
+#[command(about, version)]
 pub(super) struct Cli {
-    #[clap(subcommand)]
+    #[command(subcommand)]
     pub(super) command: Option<CliCommands>,
     /// Year of the puzzle, current year EST if not specified
     pub(super) year: Option<i32>,
@@ -15,7 +15,7 @@ pub(super) struct Cli {
 pub(super) enum CliCommands {
     /// Interact with the authentication config
     Config {
-        #[clap(short, long)]
+        #[arg(short, long)]
         /// Set session token
         set_session: bool,
     },
