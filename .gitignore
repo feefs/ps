@@ -1,3 +1,4 @@
-.venv
+.ruff_cache/
+.venv/
 advent-of-code/**/input.txt
 advent-of-code/aoc/target/
